@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap");
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    /* Usei a cor do segundo bloco que você forneceu */
+    background-color: paleturquoise; 
+    display: flex;
+    justify-content: center;
+    color: black; /* Cor do texto */
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+/* NOVO: Estilo para o GIF */
+
+/* Estilo para o GIF de tempestade */
+#storm-gif {
+    width: 250px; /* Ajuste o tamanho conforme necessário */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    /* Isso cria o espaço desejado ABAIXO do GIF */
+    margin-bottom: 50px;
+    
+    /* ADICIONADO: Centraliza o GIF horizontalmente */
+    display: block; /* Garante que o display seja bloco para margin: auto funcionar */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ... (outros estilos) ... */
+
+
+input {
+    padding: 1rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #fff;
+    font-family: inherit;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    min-width: 300px;
+    font-size: 1rem;
+}
+input:focus {
+    outline: none;
+}
+.weather {
+    text-align: center;
+    font-size: 2rem;
+    /* Adiciona espaço ACIMA do resultado do clima, para separar do input */
+    margin-top: 20px; 
+}
+.weather h2 {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centraliza o ícone/temperatura */
+}
+.weather img {
+    /* Mantenha ou ajuste o tamanho dos ícones do clima */
+    width: 60px;
+}
